@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Découpage administratif du Mali 2023</title>
+<meta name="description" content="Toutes les régions, cercles, communes, villages, fractions et quartiers du Mali avec leur code, selon les lois n°2023-005, 2023-006 et 2023-007 du 13 mars 2023. Fonctionne sans connexion.">
+<meta name="theme-color" content="#174A39">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bandeau">
+  <a class="marque" href="#/">Découpage administratif<span> du Mali 2023</span></a>
+  <div class="recherche-zone">
+    <label for="q" class="cache">Rechercher</label>
+    <input id="q" type="search" autocomplete="off" spellcheck="false"
+           placeholder="Village, commune, cercle ou code" aria-describedby="q-aide">
+    <p id="q-aide" class="aide-recherche">Les accents et les apostrophes ne comptent pas : « segou » trouve « SÉGOU ».</p>
+  </div>
+  <nav class="liens">
+    <a href="#/source">Source</a>
+    <a href="#/telecharger">Télécharger</a>
+  </nav>
+</header>
+
+<main id="vue" tabindex="-1">
+  <p>Chargement des données…</p>
+</main>
+
+<footer class="pied">
+  <p>Données : lois n°2023-005, 2023-006 et 2023-007 du 13 mars 2023 · Réalisé par Mahamadou Issiaka MAIGA (MAIGUS) - <a class="ayneha" href="https://ayneha.org">ayneha.org</a></p>
+  <p id="etat-hors-ligne"></p>
+</footer>
+
+<script src="data/decoupage-mali-2023.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
