@@ -3,40 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Découpage administratif du Mali 2023</title>
-<meta name="description" content="Toutes les régions, cercles, communes, villages, fractions et quartiers du Mali avec leur code, selon les lois n°2023-005, 2023-006 et 2023-007 du 13 mars 2023. Fonctionne sans connexion.">
-<meta name="theme-color" content="#174A39">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="style.css">
+<title>Ce site a déménagé - Beyrey - le Mali en données</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://maigus223.github.io/beyrey-mali/">
+<script>
+  // Renvoie vers la même page dans le nouveau site : #/l/... devient #/d/l/...
+  var h = location.hash.replace(/^#\/?/, "");
+  location.replace("https://maigus223.github.io/beyrey-mali/#/d/" + h);
+</script>
+<style>body{font-family:system-ui,sans-serif;background:#FAF7F0;color:#000;max-width:36rem;margin:3rem auto;padding:0 1rem;line-height:1.5}a{color:#33291F;font-weight:700}</style>
 </head>
 <body>
-<header class="bandeau">
-  <a class="marque" href="#/">Découpage administratif<span> du Mali 2023</span></a>
-  <div class="recherche-zone">
-    <label for="q" class="cache">Rechercher</label>
-    <input id="q" type="search" autocomplete="off" spellcheck="false"
-           placeholder="Village, commune, cercle ou code" aria-describedby="q-aide">
-    <p id="q-aide" class="aide-recherche">Les accents et les apostrophes ne comptent pas : « segou » trouve « SÉGOU ».</p>
-  </div>
-  <nav class="liens">
-    <a href="#/source">Source</a>
-    <a href="#/telecharger">Télécharger</a>
-  </nav>
-</header>
-
-<main id="vue" tabindex="-1">
-  <p>Chargement des données…</p>
-</main>
-
-<footer class="pied">
-  <p>Données : lois n°2023-005, 2023-006 et 2023-007 du 13 mars 2023 · Réalisé par Mahamadou Issiaka MAIGA (MAIGUS) - <a class="ayneha" href="https://ayneha.org">ayneha.org</a></p>
-  <p>Ce site donne le code administratif des lois de 2023. Vous cherchez un code postal ? Il est sur <a href="https://maigus223.github.io/codes-postaux-mali/">Codes postaux du Mali</a>.</p>
-  <p id="etat-hors-ligne"></p>
-</footer>
-
-<script src="data/decoupage-mali-2023.js"></script>
-<script src="app.js"></script>
+<h1>Ce site a déménagé</h1>
+<p>Il fait maintenant partie de <a href="https://maigus223.github.io/beyrey-mali/#/d/">Beyrey - le Mali en données</a>, avec le découpage administratif, la population et les codes postaux au même endroit.</p>
+<p>Si la page ne s'ouvre pas toute seule, cliquez sur le lien ci-dessus.</p>
 </body>
 </html>
