@@ -111,7 +111,7 @@
     D.bamako.arrondissements.forEach(function (A) { nq += A.quartiers.length; });
     var h = ariane([["District de Bamako"]]) +
       '<div class="tete"><h1>District de Bamako</h1>' +
-      '<p class="chiffres"><span>Code <b class="code">00</b></span><span>la capitale</span><span><b>7</b> arrondissements</span><span><b>' + nq + '</b> quartiers</span></p></div>' +
+      '<p class="chiffres"><span>Code administratif <b class="code">00</b></span><span>la capitale</span><span><b>7</b> arrondissements</span><span><b>' + nq + '</b> quartiers</span></p></div>' +
       '<ul class="grille large">';
     D.bamako.arrondissements.forEach(function (A) {
       h += cadre("#/b/" + A.code, A.nom, "00" + A.code, pluriel(A.quartiers.length, "quartier", "quartiers"));
@@ -142,7 +142,7 @@
     if (!A) return introuvable();
     var h = ariane([["District de Bamako", "#/bamako"], [A.nom]]) +
       '<div class="tete"><h1>' + A.nom + '</h1>' +
-      '<p class="chiffres"><span>Code <b class="code">00' + A.code + '</b></span><span>District de Bamako</span><span>' + pluriel(A.quartiers.length, "quartier", "quartiers") + '</span></p></div>' +
+      '<p class="chiffres"><span>Code administratif <b class="code">00' + A.code + '</b></span><span>District de Bamako</span><span>' + pluriel(A.quartiers.length, "quartier", "quartiers") + '</span></p></div>' +
       '<ul class="grille serree">' + cadresQ(A, null) + '</ul>';
     montrer(h, A.nom + " de Bamako");
   }
@@ -177,7 +177,7 @@
     if (!R) return introuvable();
     var h = ariane([["Région de " + R.nom]]) +
       '<div class="tete"><h1>Région de ' + esc(R.nom) + '</h1>' +
-      '<p class="chiffres"><span>Code <b class="code">' + R.code + '</b></span><span>' + pluriel(R.cercles.length, "cercle", "cercles") +
+      '<p class="chiffres"><span>Code administratif <b class="code">' + R.code + '</b></span><span>' + pluriel(R.cercles.length, "cercle", "cercles") +
       '</span><span>' + pluriel(R.nbCom, "commune", "communes") + '</span><span>' + pluriel(R.nbLoc, "localité", "localités") + '</span></p></div><ul class="grille large">';
     R.cercles.forEach(function (C) {
       h += cadre("#/c/" + C.code, "Cercle " + esc(de(C.nom)), C.code, pluriel(C.communes.length, "commune", "communes"));
@@ -191,7 +191,7 @@
     var R = C.region;
     var h = ariane([["Région de " + R.nom, "#/r/" + R.code], ["Cercle " + de(C.nom)]]) +
       '<div class="tete"><h1>Cercle ' + esc(de(C.nom)) + '</h1>' +
-      '<p class="chiffres"><span>Code <b class="code">' + C.code + '</b></span><span>' + pluriel(C.communes.length, "commune", "communes") +
+      '<p class="chiffres"><span>Code administratif <b class="code">' + C.code + '</b></span><span>' + pluriel(C.communes.length, "commune", "communes") +
       '</span><span>' + pluriel(C.nbLoc, "localité", "localités") + '</span></p></div><ul class="grille large">';
     C.communes.forEach(function (K) {
       h += cadre("#/k/" + K.code, esc(K.nom) + (K.statut === "urbaine" ? ' <span class="etiquette">urbaine</span>' : "") + (K.notes ? ' <span class="etiquette note">à savoir</span>' : ""),
@@ -212,7 +212,7 @@
     var titre = nomCommune(K);
     var h = ariane([["Région de " + R.nom, "#/r/" + R.code], ["Cercle " + de(C.nom), "#/c/" + C.code], [titre]]) +
       '<div class="tete"><h1>' + esc(titre) + '</h1>' +
-      '<p class="chiffres"><span>Code <b class="code">' + K.code + '</b></span>' +
+      '<p class="chiffres"><span>Code administratif <b class="code">' + K.code + '</b></span>' +
       (K.chef_lieu ? '<span>Chef-lieu : ' + esc(K.chef_lieu) + '</span>' : "") +
       '<span>Arrondissement ' + esc(de(K.arrondissement.nom)) + '</span>' +
       '<span>' + pluriel(K.localites.length, "localité", "localités") + '</span></p></div>' +
@@ -263,7 +263,7 @@
   }
 
   function boutonCopier(c) {
-    return '<button class="copier" type="button">Copier le code ' + c + '</button><p class="aide" id="copie-etat" role="status"></p>';
+    return '<button class="copier" type="button">Copier le code administratif ' + c + '</button><p class="aide" id="copie-etat" role="status"></p>';
   }
 
   function activerCopie(c) {
@@ -273,11 +273,11 @@
       function reussi() {
         clearTimeout(retour);
         bouton.classList.add("copie");
-        bouton.textContent = "Code " + c + " copié";
+        bouton.textContent = "Code administratif " + c + " copié";
         etat.textContent = "";
         // brun foncé tout de suite, puis retour au vert en 5 secondes
         setTimeout(function () { bouton.classList.remove("copie"); }, 50);
-        retour = setTimeout(function () { bouton.textContent = "Copier le code " + c; }, 5050);
+        retour = setTimeout(function () { bouton.textContent = "Copier le code administratif " + c; }, 5050);
       }
       function rate() { etat.textContent = "La copie n'a pas marché : sélectionnez le code à la main."; }
       // méthode qui marche partout, même en ouvrant le fichier par double-clic

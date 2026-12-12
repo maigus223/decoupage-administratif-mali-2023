@@ -1,6 +1,6 @@
 /* Garde le site sur le téléphone pour l'utiliser sans connexion.
    Changez VERSION à chaque mise à jour : les téléphones prendront la nouvelle version. */
-var VERSION = "decoupage-2023-v7";
+var VERSION = "decoupage-2023-v8";
 var FICHIERS = [
   "./", "index.html", "style.css", "app.js", "manifest.webmanifest",
   "data/decoupage-mali-2023.js", "data/decoupage-mali-2023.json", "data/decoupage-mali-2023.csv",
