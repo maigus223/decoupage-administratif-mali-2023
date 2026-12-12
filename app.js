@@ -99,7 +99,7 @@
       '<p class="chiffres"><span>la capitale</span><span><b>19</b> régions</span><span><b>' + nbC + '</b> cercles</span><span><b>' +
       nb(nbK) + '</b> communes</span><span><b>' + nb(nbL) + '</b> villages, fractions et quartiers</span></p></div>' +
       '<ul class="grille">' +
-      cadre("#/bamako", "District de Bamako", "00", "7 arrondissements, 102 quartiers", "capitale");
+      cadre("#/bamako", "District de Bamako", "00", "7 arrondissements<br>102 quartiers", "capitale");
     D.regions.forEach(function (R) {
       h += cadre("#/r/" + R.code, esc(R.nom), R.code, pluriel(R.cercles.length, "cercle", "cercles"));
     });

@@ -202,3 +202,6 @@ a.cadre:hover { border-color: var(--vert); background: var(--vert-pale); }
 }
 .texte-court { font-size: 0.97rem; }
 .texte-court li { line-height: 1.35; }
+
+/* Bamako : les deux nombres l'un sous l'autre, alignés à droite */
+.cadre.capitale .compte { line-height: 1.3; }
